@@ -1,0 +1,5 @@
+payment_config.local.php
+uploads/qurban_bukti/*
+!uploads/qurban_bukti/.gitkeep
+data/tripay_orders/*
+!data/tripay_orders/.gitkeep
